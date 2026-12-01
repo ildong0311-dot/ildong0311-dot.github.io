@@ -1,102 +1,589 @@
 {
-  "academy": "강의하는아이들 배곧수학학원",
-  "badge": "강의하는아이들 배곧수학학원 · 자체실행반",
-  "title": "강의하는아이들 배곧수학학원 이번 주 마케팅 실행 성과",
-  "period_label": "2026. 11. 16(월) ~ 11. 22(일) 최종 · 11. 24(화) 09:05 집계 · 공개 발행분만",
-  "owner_line": "김일동 원장 · 경기 시흥시 배곧동",
-  "updated_at": "2026-11-24T09:05:00+09:00",
-  "stats": [
-    { "value": 70, "label": "전체 공개 건수" },
-    { "value": 29, "label": "블로그 편수" },
-    { "value": 21, "label": "숏폼 편수" }
-  ],
-  "summary": [
-    { "label": "네이버 블로그 (4계정)", "value": "29편", "note": "" },
-    { "label": "유튜브 쇼츠 (@jacky7256)", "value": "7편", "note": "" },
-    { "label": "틱톡 (@user188180010)", "value": "7건", "note": "" },
-    { "label": "네이버 클립 (@baegot_math)", "value": "7건", "note": "" },
-    { "label": "네이버 플레이스 새소식", "value": "7건", "note": "" },
-    { "label": "학원 홈페이지 (bg.gang-a.net)", "value": "13건", "note": "" },
-    { "label": "인스타그램 (@lecturing_children)", "value": "0건", "note": "11/22 보안문자 차단" }
-  ],
-  "summary_note": "같은 영상을 유튜브·틱톡·클립에 각각 올린 건은 채널별로 셉니다. 모든 건은 실제 공개 발행된 글·영상 링크입니다.",
-  "filters": [
-    { "key": "all", "label": "전체", "count": 70 },
-    { "key": "blog", "label": "블로그", "count": 29 },
-    { "key": "yt", "label": "유튜브 쇼츠", "count": 7 },
-    { "key": "short", "label": "틱톡·클립", "count": 14 },
-    { "key": "etc", "label": "플레이스·홈페이지", "count": 20 }
-  ],
-  "items": [
-    { "date": "2026-11-22", "dow": "일", "time": "22:47", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "강의하는아이들 배곧수학학원 제대로 알기 (김일동 원장 직접 설명)", "sub": "게시판 47번 글 · 32분 학원 소개 영상", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=47" },
-    { "date": "2026-11-22", "dow": "일", "time": "22:46", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "26년 경력 원장이 직접 말하는 수학 공부의 본질", "sub": "게시판 46번 글 · 원장 교육 철학 클립 4편", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=46" },
-    { "date": "2026-11-22", "dow": "일", "time": "13:49", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "배곧누리초 수학 | 분수 곱셈에서 약분을 건너뛴 아이, 5학년 2학기부터 벌어집니다", "sub": "게시판 45번 글", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=45" },
-    { "date": "2026-11-22", "dow": "일", "time": "13:46", "cat": "blog", "ch": "네이버 블로그 · skid8888", "title": "고잔초 수학 | 4학년 다각형 내각의 합, 외우면 5학년에서 무너집니다", "sub": "내각의 합을 외운 아이가 서술형에서 멈추는 자리", "url": "https://blog.naver.com/gang_a__/224486981740" },
-    { "date": "2026-11-22", "dow": "일", "time": "13:41", "cat": "blog", "ch": "네이버 블로그 · hyhs94", "title": "함현중 수학 | 풀이는 맞는데 설명을 못 하는 아이, 중2 서술형에서 흔들립니다", "sub": "설명하는 습관이 서술형 점수를 가릅니다", "url": "https://blog.naver.com/gang-a-/224486977057" },
-    { "date": "2026-11-22", "dow": "일", "time": "13:37", "cat": "blog", "ch": "네이버 블로그 · hyhs93", "title": "배곧해솔중 수학 | 겉넓이와 부피를 한 공식으로 푸는 아이, 서술형에서 절반을 잃습니다", "sub": "겉넓이와 부피를 한 공식으로 푸는 아이", "url": "https://blog.naver.com/gang-a_/224486972763" },
-    { "date": "2026-11-22", "dow": "일", "time": "13:30", "cat": "blog", "ch": "네이버 블로그 · ildong94(공식)", "title": "배곧누리초 수학 | 분수 곱셈에서 약분을 건너뛴 아이, 5학년 2학기부터 벌어집니다", "sub": "약분은 곱하기 전에 하는 설계입니다", "url": "https://blog.naver.com/gang_a-/224486966363" },
-    { "date": "2026-11-22", "dow": "일", "time": "", "cat": "place", "ch": "네이버 플레이스 새소식", "title": "분수 곱셈에서 멈추는 아이, 원인은 계산이 아닙니다", "sub": "요약 + 사진 1장 + 원문 링크", "url": "https://m.place.naver.com/place/1693274368/feed" },
-    { "date": "2026-11-21", "dow": "토", "time": "13:42", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "배곧라온초 수학 | 소수의 나눗셈에서 소수점을 못 찍는 아이, 원인은 계산이 아닙니다", "sub": "게시판 44번 글", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=44" },
-    { "date": "2026-11-21", "dow": "토", "time": "13:39", "cat": "blog", "ch": "네이버 블로그 · skid8888", "title": "인천논현중 수학 | 원기둥 겉넓이 공식을 외운 아이가 서술형에서 3점을 잃는 이유", "sub": "서술형은 공식이 아니라 순서로 채점됩니다", "url": "https://blog.naver.com/gang_a__/224485929943" },
-    { "date": "2026-11-21", "dow": "토", "time": "13:34", "cat": "blog", "ch": "네이버 블로그 · hyhs94", "title": "서해초 수학 | 4학년 어림하기에서 '올림'과 '반올림'이 뒤섞이는 아이, 문장제에서 갈립니다", "sub": "어림하기는 숫자보다 방향이 먼저입니다", "url": "https://blog.naver.com/gang-a-/224485925699" },
-    { "date": "2026-11-21", "dow": "토", "time": "13:31", "cat": "blog", "ch": "네이버 블로그 · hyhs93", "title": "배곧중 수학 | 원뿔 겉넓이에서 반지름과 지름을 바꿔 넣는 아이, 기말 전에 잡아야 합니다", "sub": "중1 2학기 기말, 마지막 넓이에서 새는 점수", "url": "https://blog.naver.com/gang-a_/224485922354" },
-    { "date": "2026-11-21", "dow": "토", "time": "13:26", "cat": "blog", "ch": "네이버 블로그 · ildong94(공식)", "title": "배곧라온초 수학 | 소수의 나눗셈에서 소수점을 못 찍는 아이, 원인은 계산이 아닙니다", "sub": "몫의 소수점 자리에서 갈리는 5~6학년", "url": "https://blog.naver.com/gang_a-/224485918154" },
-    { "date": "2026-11-21", "dow": "토", "time": "13:24", "cat": "tt", "ch": "틱톡 · @user188180010", "title": "이건 숫자가 너무 커서 안 돼 | 세 자리 수 덧셈", "sub": "세 자리 수 덧셈 설명 영상", "url": "https://www.tiktok.com/@user188180010/video/7710475860335283463" },
-    { "date": "2026-11-21", "dow": "토", "time": "13:23", "cat": "yt", "ch": "유튜브 쇼츠 · @jacky7256", "title": "이건 숫자가 너무 커서 안 돼 | 세 자리 수 덧셈", "sub": "세 자리 수 덧셈 설명 영상", "url": "https://youtube.com/shorts/mVzw8_HdThg" },
-    { "date": "2026-11-21", "dow": "토", "time": "", "cat": "clip", "ch": "네이버 클립 · @baegot_math", "title": "이건 숫자가 너무 커서 안 돼 | 세 자리 수 덧셈", "sub": "3사 동시 전체공개", "url": "https://naver.me/5UVLpBmU" },
-    { "date": "2026-11-21", "dow": "토", "time": "", "cat": "place", "ch": "네이버 플레이스 새소식", "title": "소수점에서 멈추는 아이, 원인은 계산이 아닙니다", "sub": "요약 + 사진 1장 + 원문 링크", "url": "https://m.place.naver.com/place/1693274368/feed" },
-    { "date": "2026-11-20", "dow": "금", "time": "15:34", "cat": "blog", "ch": "네이버 블로그 · ildong94(공식)", "title": "배곧 수학학원 | \"패드로 수업하면 인강만 틀어주는 거 아닌가요?\" 원장이 직접 답합니다", "sub": "6단계 학습 순환 · 걱정 vs 실제 비교표", "url": "https://blog.naver.com/gang_a-/224484836615" },
-    { "date": "2026-11-20", "dow": "금", "time": "13:43", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "배곧초 4학년 각도 | 눈금은 읽는데 각이 안 보이는 아이에게 필요한 한 가지", "sub": "게시판 43번 글", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=43" },
-    { "date": "2026-11-20", "dow": "금", "time": "13:39", "cat": "blog", "ch": "네이버 블로그 · skid8888", "title": "사리울중 수학 | 시험 전날 벼락치기로 90점 맞던 아이가 2학기에 무너지는 지점", "sub": "1학기엔 통하던 방법이 2학기에 통하지 않을 때", "url": "https://blog.naver.com/gang_a__/224484684691" },
-    { "date": "2026-11-20", "dow": "금", "time": "13:35", "cat": "blog", "ch": "네이버 블로그 · hyhs94", "title": "송운초 수학 | 원의 넓이에서 3.14를 두 번 곱하는 6학년, 원인은 문장제입니다", "sub": "반지름과 지름을 바꿔 넣는 6학년", "url": "https://blog.naver.com/gang-a-/224484679045" },
-    { "date": "2026-11-20", "dow": "금", "time": "13:31", "cat": "blog", "ch": "네이버 블로그 · hyhs93", "title": "배곧라라중 수학 | 서술형에서 매번 3점씩 새는 아이, 답은 아는데 말이 안 나오는 이유", "sub": "답을 몰라서가 아니라 쓰는 걸 못해서", "url": "https://blog.naver.com/gang-a_/224484674477" },
-    { "date": "2026-11-20", "dow": "금", "time": "13:26", "cat": "blog", "ch": "네이버 블로그 · ildong94(공식)", "title": "배곧초 수학 | 4학년 각도에서 생긴 빈틈은 5학년 다각형에서 반드시 드러납니다", "sub": "'집에서 하면 맞는데' 학원에서 틀리는 이유", "url": "https://blog.naver.com/gang_a-/224484669496" },
-    { "date": "2026-11-20", "dow": "금", "time": "13:24", "cat": "tt", "ch": "틱톡 · @user188180010", "title": "아이가 직접 설명하며 푸는 수학 시간", "sub": "학생 설명 수업 현장", "url": "https://www.tiktok.com/@user188180010/video/7710104750527696136" },
-    { "date": "2026-11-20", "dow": "금", "time": "13:23", "cat": "yt", "ch": "유튜브 쇼츠 · @jacky7256", "title": "아이가 직접 설명하며 푸는 수학 시간", "sub": "학생 설명 수업 현장", "url": "https://youtube.com/shorts/5i9I6-v59pE" },
-    { "date": "2026-11-20", "dow": "금", "time": "", "cat": "clip", "ch": "네이버 클립 · @baegot_math", "title": "아이가 직접 설명하며 푸는 수학 시간", "sub": "3사 동시 전체공개", "url": "https://naver.me/5yhF5j34" },
-    { "date": "2026-11-20", "dow": "금", "time": "", "cat": "place", "ch": "네이버 플레이스 새소식", "title": "배곧초 4학년 각도, 각도기 눈금은 읽는데 각이 안 보이는 이유", "sub": "요약 + 사진 1장 + 원문 링크", "url": "https://m.place.naver.com/place/1693274368/feed" },
-    { "date": "2026-11-19", "dow": "목", "time": "13:51", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "배곧해솔초 4학년 각도 | 각도기 눈금은 읽는데 각이 안 보이는 이유", "sub": "게시판 42번 글", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=42" },
-    { "date": "2026-11-19", "dow": "목", "time": "13:49", "cat": "blog", "ch": "네이버 블로그 · skid8888", "title": "고잔중 수학 | 중2 2학기에 수학을 놓치면 고1 선택과목까지 흔들립니다", "sub": "중2 2학기 도형에서 조용히 손을 놓는 순간", "url": "https://blog.naver.com/gang_a__/224483358363" },
-    { "date": "2026-11-19", "dow": "목", "time": "13:44", "cat": "blog", "ch": "네이버 블로그 · hyhs94", "title": "함현초 수학 | 세 수의 최소공배수에서 무너지는 5학년, 두 수 공식만 외운 탓입니다", "sub": "두 수는 푸는데 세 수에서 손이 멈추는 5학년", "url": "https://blog.naver.com/gang-a-/224483351974" },
-    { "date": "2026-11-19", "dow": "목", "time": "13:39", "cat": "blog", "ch": "네이버 블로그 · hyhs93", "title": "배곧해솔중 수학 | 원뿔 겉넓이에서 점수가 끊기는 이유, 공식은 아는데 답이 틀립니다", "sub": "공식은 맞게 적었는데 답만 어긋나는 이유", "url": "https://blog.naver.com/gang-a_/224483345684" },
-    { "date": "2026-11-19", "dow": "목", "time": "13:33", "cat": "blog", "ch": "네이버 블로그 · ildong94(공식)", "title": "배곧해솔초 수학 | 각도기 눈금은 읽는데 각이 안 보이는 4학년, 원인은 회전입니다", "sub": "60도를 120도로 적어 오는 아이의 원인", "url": "https://blog.naver.com/gang_a-/224483338535" },
-    { "date": "2026-11-19", "dow": "목", "time": "13:27", "cat": "tt", "ch": "틱톡 · @user188180010", "title": "문제를 잘 보는 것부터 시작됩니다 | 초등 수의 크기 비교", "sub": "초등 수의 크기 비교", "url": "https://www.tiktok.com/@user188180010/video/7709734445766462738" },
-    { "date": "2026-11-19", "dow": "목", "time": "13:24", "cat": "yt", "ch": "유튜브 쇼츠 · @jacky7256", "title": "문제를 잘 보는 것부터 시작됩니다 | 초등 수의 크기 비교", "sub": "초등 수의 크기 비교", "url": "https://youtube.com/shorts/mUMUwmfBpog" },
-    { "date": "2026-11-19", "dow": "목", "time": "", "cat": "clip", "ch": "네이버 클립 · @baegot_math", "title": "문제를 잘 보는 것부터 시작됩니다 | 초등 수의 크기 비교", "sub": "3사 동시 전체공개", "url": "https://naver.me/5eD5QXaW" },
-    { "date": "2026-11-19", "dow": "목", "time": "", "cat": "place", "ch": "네이버 플레이스 새소식", "title": "배곧해솔초 4학년 각도, 눈금은 읽는데 각이 안 보이는 이유", "sub": "요약 + 사진 1장 + 원문 링크", "url": "https://m.place.naver.com/place/1693274368/feed" },
-    { "date": "2026-11-18", "dow": "수", "time": "13:50", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "배곧라온초 5·6학년 넓이·시간 | 문장제에서 멈추는 아이에게 필요한 세 단계", "sub": "게시판 41번 글", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=41" },
-    { "date": "2026-11-18", "dow": "수", "time": "13:44", "cat": "blog", "ch": "네이버 블로그 · skid8888", "title": "인천논현중 수학 | 학원 세 곳을 옮겨도 제자리였던 아이가 달라진 지점", "sub": "학원을 두 곳 바꿔도 그대로였던 이유", "url": "https://blog.naver.com/gang_a__/224481928391" },
-    { "date": "2026-11-18", "dow": "수", "time": "13:40", "cat": "blog", "ch": "네이버 블로그 · hyhs94", "title": "정왕동 서해초 수학 | 3·4학년 분수와 각도, 지금 생긴 구멍은 6학년에 벌어집니다", "sub": "3학년 분수 그림에서 이미 갈리는 아이", "url": "https://blog.naver.com/gang-a-/224481922221" },
-    { "date": "2026-11-18", "dow": "수", "time": "13:35", "cat": "blog", "ch": "네이버 블로그 · hyhs93", "title": "배곧중 수학 | 기말 서술형에서 점수가 새는 이유, 답은 맞는데 과정이 없습니다", "sub": "'맞았는데 감점'이 쌓이는 중2 기말", "url": "https://blog.naver.com/gang-a_/224481915777" },
-    { "date": "2026-11-18", "dow": "수", "time": "13:28", "cat": "blog", "ch": "네이버 블로그 · ildong94(공식)", "title": "배곧라온초 수학 | 넓이·시간 문제에서 멈추는 5·6학년, 계산보다 먼저 봐야 할 한 가지", "sub": "넓이 단원에서 식을 아예 안 세우는 아이", "url": "https://blog.naver.com/gang_a-/224481905364" },
-    { "date": "2026-11-18", "dow": "수", "time": "13:23", "cat": "tt", "ch": "틱톡 · @user188180010", "title": "우리 아이 수학, 지금 이 방향이 맞을까요? | 2026 슈퍼데이", "sub": "11/26 설명회 홍보", "url": "https://www.tiktok.com/@user188180010/video/7709362461522152722" },
-    { "date": "2026-11-18", "dow": "수", "time": "13:23", "cat": "yt", "ch": "유튜브 쇼츠 · @jacky7256", "title": "우리 아이 수학, 지금 이 방향이 맞을까요? | 2026 슈퍼데이", "sub": "11/26 설명회 홍보", "url": "https://youtube.com/shorts/B5Ql-_gF3Ww" },
-    { "date": "2026-11-18", "dow": "수", "time": "", "cat": "clip", "ch": "네이버 클립 · @baegot_math", "title": "우리 아이 수학, 지금 이 방향이 맞을까요? | 2026 슈퍼데이", "sub": "3사 동시 전체공개", "url": "https://naver.me/FRo5iMPy" },
-    { "date": "2026-11-18", "dow": "수", "time": "", "cat": "place", "ch": "네이버 플레이스 새소식", "title": "배곧라온초 5·6학년 넓이·시간, 문장제에서 멈추는 이유", "sub": "요약 + 사진 1장 + 원문 링크", "url": "https://m.place.naver.com/place/1693274368/feed" },
-    { "date": "2026-11-17", "dow": "화", "time": "15:47", "cat": "yt", "ch": "유튜브 쇼츠 · @jacky7256", "title": "각각 곱해주면 되는 문제 | 초등 곱셈 원리", "sub": "초등 곱셈 원리 설명 영상", "url": "https://youtube.com/shorts/0eFe5KbAGUQ" },
-    { "date": "2026-11-17", "dow": "화", "time": "14:02", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "배곧초 소수 곱셈 | 답은 맞히는데 설명은 못 하는 아이에게 필요한 것", "sub": "게시판 40번 글", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=40" },
-    { "date": "2026-11-17", "dow": "화", "time": "13:48", "cat": "blog", "ch": "네이버 블로그 · skid8888", "title": "인천 소래초 수학 | 소래대교 건너 배곧까지 오는 이유, 분수 혼합계산의 빈틈", "sub": "계산 실수로 넘기면 같은 자리에서 또 틀립니다", "url": "https://blog.naver.com/gang_a__/224480488995" },
-    { "date": "2026-11-17", "dow": "화", "time": "13:44", "cat": "tt", "ch": "틱톡 · @user188180010", "title": "각각 곱해주면 되는 문제 | 초등 곱셈 원리", "sub": "초등 곱셈 원리 설명 영상", "url": "https://www.tiktok.com/@user188180010/video/7708996605336177927" },
-    { "date": "2026-11-17", "dow": "화", "time": "13:42", "cat": "blog", "ch": "네이버 블로그 · hyhs94", "title": "정왕중 수학 | 중1 도형과 입체 기말, 공식 암기 대신 설명하는 습관이 등급을 가릅니다", "sub": "원기둥 겉넓이 공식을 외운 아이가 멈추는 자리", "url": "https://blog.naver.com/gang-a-/224480480965" },
-    { "date": "2026-11-17", "dow": "화", "time": "13:36", "cat": "blog", "ch": "네이버 블로그 · hyhs93", "title": "배곧해솔중 수학 | 다각형 내각의 합, 공식만 외운 아이가 서술형에서 무너지는 이유", "sub": "(n-2)×180을 외운 아이에게 빠진 한 가지", "url": "https://blog.naver.com/gang-a_/224480472516" },
-    { "date": "2026-11-17", "dow": "화", "time": "13:30", "cat": "blog", "ch": "네이버 블로그 · ildong94(공식)", "title": "배곧초 수학 | 소수 곱셈, 답은 맞히는데 설명은 못 하는 이유", "sub": "0.8 × 0.5를 0.4라 쓴 아이에게 물어야 할 것", "url": "https://blog.naver.com/gang_a-/224480464011" },
-    { "date": "2026-11-17", "dow": "화", "time": "", "cat": "clip", "ch": "네이버 클립 · @baegot_math", "title": "각각 곱해주면 되는 문제 | 초등 곱셈 원리", "sub": "3사 동시 전체공개", "url": "https://naver.me/xrzwAplP" },
-    { "date": "2026-11-17", "dow": "화", "time": "", "cat": "place", "ch": "네이버 플레이스 새소식", "title": "배곧초 소수 곱셈, 설명하는 습관이 답입니다", "sub": "요약 + 사진 1장 + 원문 링크", "url": "https://m.place.naver.com/place/1693274368/feed" },
-    { "date": "2026-11-16", "dow": "월", "time": "16:56", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "[설명회 안내] 우리 아이 수학, 지금 이 방향이 맞을까요? | 11/26 슈퍼데이 설명회", "sub": "게시판 39번 글 · 설명회 쇼츠 추가", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=39" },
-    { "date": "2026-11-16", "dow": "월", "time": "16:46", "cat": "tt", "ch": "틱톡 · @user188180010", "title": "우리 아이 수학, 지금 이 방향이 맞을까요? | 11/26 학부모 설명회", "sub": "설명회 홍보 · 신청 링크 댓글", "url": "https://www.tiktok.com/@user188180010/video/7708672590990134535" },
-    { "date": "2026-11-16", "dow": "월", "time": "16:42", "cat": "yt", "ch": "유튜브 쇼츠 · @jacky7256", "title": "우리 아이 수학, 지금 이 방향이 맞을까요? | 11/26 학부모 설명회", "sub": "설명회 홍보 · 신청 링크 댓글", "url": "https://youtube.com/shorts/OfCizO92NDs" },
-    { "date": "2026-11-16", "dow": "월", "time": "15:27", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "배곧해솔초 5학년 분수 나눗셈 | \"왜 작아져요?\"에서 멈추는 아이에게 보여줄 것", "sub": "게시판 38번 글", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=38" },
-    { "date": "2026-11-16", "dow": "월", "time": "14:47", "cat": "blog", "ch": "네이버 블로그 · hyhs94", "title": "논현초 수학 | 단원평가 사흘 전, 문제집 한 권보다 설명 한 번이 남는 이유", "sub": "시험 사흘 전, 문제집보다 설명이 남는 이유", "url": "https://blog.naver.com/gang-a-/224479141333" },
-    { "date": "2026-11-16", "dow": "월", "time": "14:46", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "[수업 영상] 여기서 이렇게 반을 나누면 | 중등 평면도형 넓이", "sub": "게시판 37번 글 · 수업 영상", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=37" },
-    { "date": "2026-11-16", "dow": "월", "time": "14:41", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "배곧 수학학원 수업 방식 | 플립러닝 · 백지테스트 · 하브루타 설명 수업", "sub": "게시판 35번 글", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=35" },
-    { "date": "2026-11-16", "dow": "월", "time": "14:41", "cat": "home", "ch": "학원 홈페이지 · gallery4", "title": "시흥 배곧 수학학원 강의하는아이들 | 문제를 푸는 아이에서 풀이를 설명하는 아이로", "sub": "게시판 36번 글", "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=36" },
-    { "date": "2026-11-16", "dow": "월", "time": "14:17", "cat": "blog", "ch": "네이버 블로그 · hyhs93", "title": "함현중 수학 | 중2 일차함수, 공식은 아는데 그래프에서 멈추는 이유", "sub": "두 점이 주어지면 식부터 찾는 아이에게 필요한 것", "url": "https://blog.naver.com/gang-a_/224479099402" },
-    { "date": "2026-11-16", "dow": "월", "time": "13:53", "cat": "blog", "ch": "네이버 블로그 · skid8888", "title": "배곧중 수학 | 도형 문제에서 보조선 하나 못 그어 10점을 잃는 이유", "sub": "중2 기말 도형, 공식은 아는데 손이 멈추는 이유", "url": "https://blog.naver.com/gang_a__/224479065742" },
-    { "date": "2026-11-16", "dow": "월", "time": "13:38", "cat": "blog", "ch": "네이버 블로그 · ildong94(공식)", "title": "배곧해솔초 수학 | 분수 나눗셈에서 \"왜 작아지지?\" 아이가 멈추는 순간", "sub": "종이띠를 접어 '나누면 작아진다'를 보여주는 순서", "url": "https://blog.naver.com/gang_a-/224479046187" },
-    { "date": "2026-11-16", "dow": "월", "time": "10:05", "cat": "tt", "ch": "틱톡 · @user188180010", "title": "여기서 이렇게 반을 나누면 | 중등 평면도형 넓이", "sub": "중등 평면도형 넓이 20초 설명", "url": "https://www.tiktok.com/@user188180010/video/7708569228751736072" },
-    { "date": "2026-11-16", "dow": "월", "time": "09:58", "cat": "yt", "ch": "유튜브 쇼츠 · @jacky7256", "title": "여기서 이렇게 반을 나누면 | 중등 평면도형 넓이", "sub": "중등 평면도형 넓이 20초 설명", "url": "https://youtube.com/shorts/TixR_gJLc9k" },
-    { "date": "2026-11-16", "dow": "월", "time": "", "cat": "clip", "ch": "네이버 클립 · @baegot_math", "title": "여기서 이렇게 반을 나누면 | 중등 평면도형 넓이", "sub": "3사 동시 전체공개", "url": "https://naver.me/5DZ0hiiw" },
-    { "date": "2026-11-16", "dow": "월", "time": "", "cat": "clip", "ch": "네이버 클립 · @baegot_math", "title": "우리 아이 수학, 지금 이 방향이 맞을까요? | 11/26 학부모 설명회", "sub": "설명회 홍보 · 3사 동시 전체공개", "url": "https://naver.me/GntDCziT" },
-    { "date": "2026-11-16", "dow": "월", "time": "", "cat": "place", "ch": "네이버 플레이스 새소식", "title": "배곧해솔초 5학년 분수 나눗셈, 접어서 보여주면 달라집니다", "sub": "요약 + 사진 1장 + 원문 링크", "url": "https://m.place.naver.com/place/1693274368/feed" }
-  ]
+ "academy": "강의하는아이들 배곧수학학원",
+ "badge": "강의하는아이들 배곧수학학원 · 자체실행반",
+ "title": "강의하는아이들 배곧수학학원 이번 주 마케팅 실행 성과",
+ "period_label": "2026. 11. 23(월) ~ 11. 29(일) 최종 · 12. 1(화) 09:08 집계 · 공개 발행분만",
+ "owner_line": "김일동 원장 · 경기 시흥시 배곧동",
+ "updated_at": "2026-12-01T09:08:05+09:00",
+ "stats": [
+  {
+   "value": 50,
+   "label": "전체 공개 건수"
+  },
+  {
+   "value": 29,
+   "label": "블로그 편수"
+  },
+  {
+   "value": 7,
+   "label": "숏폼 편수"
+  }
+ ],
+ "summary": [
+  {
+   "label": "네이버 블로그 (4계정)",
+   "value": "29편",
+   "note": ""
+  },
+  {
+   "label": "유튜브 쇼츠 (@jacky7256)",
+   "value": "2편",
+   "note": ""
+  },
+  {
+   "label": "틱톡 (@user188180010)",
+   "value": "2건",
+   "note": ""
+  },
+  {
+   "label": "네이버 클립 (@baegot_math)",
+   "value": "2건",
+   "note": ""
+  },
+  {
+   "label": "네이버 플레이스 새소식",
+   "value": "7건",
+   "note": ""
+  },
+  {
+   "label": "학원 홈페이지 (bg.gang-a.net)",
+   "value": "7건",
+   "note": ""
+  },
+  {
+   "label": "인스타그램 (@lecturing_children)",
+   "value": "1건",
+   "note": "원장님 직접 업로드"
+  }
+ ],
+ "summary_note": "같은 영상을 유튜브·틱톡·클립·인스타에 각각 올린 건은 채널별로 셉니다. 모든 건은 실제 공개 발행된 글·영상 링크입니다. 이번 주 숏폼은 비축 영상이 소진돼 11/23·11/24 두 편씩만 발행됐습니다.",
+ "filters": [
+  {
+   "key": "all",
+   "label": "전체",
+   "count": 50
+  },
+  {
+   "key": "blog",
+   "label": "블로그",
+   "count": 29
+  },
+  {
+   "key": "yt",
+   "label": "유튜브 쇼츠",
+   "count": 2
+  },
+  {
+   "key": "short",
+   "label": "틱톡·클립·인스타",
+   "count": 5
+  },
+  {
+   "key": "etc",
+   "label": "플레이스·홈페이지",
+   "count": 14
+  }
+ ],
+ "items": [
+  {
+   "date": "2026-11-29",
+   "dow": "일",
+   "time": "13:38",
+   "cat": "home",
+   "ch": "학원 홈페이지 · gallery4",
+   "title": "12월 2일(수) 10:30 온라인 LIVE 설명회와 겨울방학 학습 상담 안내",
+   "sub": "게시판 54번 글",
+   "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=54"
+  },
+  {
+   "date": "2026-11-29",
+   "dow": "일",
+   "time": "13:33",
+   "cat": "blog",
+   "ch": "네이버 블로그 · skid8888",
+   "title": "대부중 수학 | 전개도를 못 그리면 겉넓이는 시작도 못 합니다",
+   "sub": "중1 전개도·겉넓이",
+   "url": "https://blog.naver.com/gang_a__/224496859768"
+  },
+  {
+   "date": "2026-11-29",
+   "dow": "일",
+   "time": "13:30",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs94",
+   "title": "소래초 수학 | 도형 넓이 문제만 나오면 펜을 놓는 아이",
+   "sub": "초등 도형 넓이·소래대교 권역",
+   "url": "https://blog.naver.com/gang-a-/224496857243"
+  },
+  {
+   "date": "2026-11-29",
+   "dow": "일",
+   "time": "13:28",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs93",
+   "title": "배곧해솔중 수학 | 연립방정식 활용에서 식을 못 세우는 이유",
+   "sub": "중등 연립방정식 활용·서술형",
+   "url": "https://blog.naver.com/gang-a_/224496854961"
+  },
+  {
+   "date": "2026-11-29",
+   "dow": "일",
+   "time": "13:25",
+   "cat": "blog",
+   "ch": "네이버 블로그 · ildong94(공식)",
+   "title": "배곧해솔초 수학 | 분모가 다르면 손이 멈추는 아이들",
+   "sub": "초5 통분·12/2 온라인 LIVE 연결",
+   "url": "https://blog.naver.com/gang_a-/224496852632"
+  },
+  {
+   "date": "2026-11-29",
+   "dow": "일",
+   "time": "",
+   "cat": "place",
+   "ch": "네이버 플레이스 새소식",
+   "title": "12/2(수) 10:30 온라인 LIVE와 오늘의 배곧해솔초 분수 이야기",
+   "sub": "요약 + 사진 1장 + 원문 링크",
+   "url": "https://m.place.naver.com/place/1693274368/feed"
+  },
+  {
+   "date": "2026-11-28",
+   "dow": "토",
+   "time": "13:44",
+   "cat": "home",
+   "ch": "학원 홈페이지 · gallery4",
+   "title": "12월 2일(수) 10:30 온라인 LIVE 설명회 안내와 겨울방학 학습 상담",
+   "sub": "게시판 53번 글",
+   "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=53"
+  },
+  {
+   "date": "2026-11-28",
+   "dow": "토",
+   "time": "13:39",
+   "cat": "blog",
+   "ch": "네이버 블로그 · skid8888",
+   "title": "군서중 수학 | 정왕동에서 수학을 옮긴 학부모님이 하신 말",
+   "sub": "중등·정왕동 통학",
+   "url": "https://blog.naver.com/gang_a__/224495831514"
+  },
+  {
+   "date": "2026-11-28",
+   "dow": "토",
+   "time": "13:36",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs94",
+   "title": "논현초 수학 | 소래대교를 건너 배곧까지 오시는 이유",
+   "sub": "초등·차량 통학 권역",
+   "url": "https://blog.naver.com/gang-a-/224495828224"
+  },
+  {
+   "date": "2026-11-28",
+   "dow": "토",
+   "time": "13:32",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs93",
+   "title": "배곧중 수학 | 서술형에서 매번 3점씩 새는 이유",
+   "sub": "중등 서술형 감점·고1 연계",
+   "url": "https://blog.naver.com/gang-a_/224495824774"
+  },
+  {
+   "date": "2026-11-28",
+   "dow": "토",
+   "time": "13:28",
+   "cat": "blog",
+   "ch": "네이버 블로그 · ildong94(공식)",
+   "title": "배곧초 수학 | 답은 맞는데 왜 틀렸다고 하는 걸까요",
+   "sub": "초3 풀이 과정·4학년 대비",
+   "url": "https://blog.naver.com/gang_a-/224495821281"
+  },
+  {
+   "date": "2026-11-28",
+   "dow": "토",
+   "time": "",
+   "cat": "place",
+   "ch": "네이버 플레이스 새소식",
+   "title": "12월 2일(수) 10:30 온라인 LIVE 설명회, 집에서 함께하세요",
+   "sub": "요약 + 사진 1장 + 신청 링크",
+   "url": "https://m.place.naver.com/place/1693274368/feed"
+  },
+  {
+   "date": "2026-11-27",
+   "dow": "금",
+   "time": "14:05",
+   "cat": "blog",
+   "ch": "네이버 블로그 · ildong94(공식)",
+   "title": "배곧수학학원 강의하는 아이들 12월 수업 안내",
+   "sub": "12월 수업 일정·보강 안내",
+   "url": "https://blog.naver.com/gang_a-/224494567161"
+  },
+  {
+   "date": "2026-11-27",
+   "dow": "금",
+   "time": "14:00",
+   "cat": "home",
+   "ch": "학원 홈페이지 · gallery4",
+   "title": "11월 26일 학부모 설명회 현장 후기와 12월 2일 온라인 설명회 안내",
+   "sub": "게시판 52번 글",
+   "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=52"
+  },
+  {
+   "date": "2026-11-27",
+   "dow": "금",
+   "time": "13:55",
+   "cat": "blog",
+   "ch": "네이버 블로그 · skid8888",
+   "title": "고잔중 수학 | 어제 설명회에서 나눈 중등 수학 이야기, 글로 다시 정리합니다",
+   "sub": "11/26 원내 설명회 후기·중등",
+   "url": "https://blog.naver.com/gang_a__/224494551872"
+  },
+  {
+   "date": "2026-11-27",
+   "dow": "금",
+   "time": "13:49",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs94",
+   "title": "서해초 수학 | 어제 자리하지 못하셨다면, 12월 2일 온라인에서 뵙겠습니다",
+   "sub": "12/2 온라인 설명회 독려",
+   "url": "https://blog.naver.com/gang-a-/224494543866"
+  },
+  {
+   "date": "2026-11-27",
+   "dow": "금",
+   "time": "13:44",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs93",
+   "title": "배곧라라중 수학 | 설명회에서 중등 학부모님이 가장 오래 앉아 계신 이유",
+   "sub": "11/26 원내 설명회 후기·중등",
+   "url": "https://blog.naver.com/gang-a_/224494536855"
+  },
+  {
+   "date": "2026-11-27",
+   "dow": "금",
+   "time": "13:38",
+   "cat": "blog",
+   "ch": "네이버 블로그 · ildong94(공식)",
+   "title": "배곧누리초 수학 | 어제 설명회에서 초등 학부모님이 가장 많이 물으신 것",
+   "sub": "11/26 원내 설명회 후기·초등",
+   "url": "https://blog.naver.com/gang_a-/224494527529"
+  },
+  {
+   "date": "2026-11-27",
+   "dow": "금",
+   "time": "",
+   "cat": "place",
+   "ch": "네이버 플레이스 새소식",
+   "title": "11월 26일 설명회 현장 후기, 12월 2일 온라인 설명회",
+   "sub": "현장 사진 1장 + 신청 링크",
+   "url": "https://m.place.naver.com/place/1693274368/feed"
+  },
+  {
+   "date": "2026-11-26",
+   "dow": "목",
+   "time": "13:57",
+   "cat": "home",
+   "ch": "학원 홈페이지 · gallery4",
+   "title": "겨울방학 수학, 아이마다 다른 빈틈부터 확인하는 1:1 학습 진단 (12월 2일 비대면 설명회 안내)",
+   "sub": "게시판 51번 글",
+   "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=51"
+  },
+  {
+   "date": "2026-11-26",
+   "dow": "목",
+   "time": "13:51",
+   "cat": "blog",
+   "ch": "네이버 블로그 · skid8888",
+   "title": "인천논현중 수학 | 부피 공식은 아는데 서술형에서 점수를 잃는 이유",
+   "sub": "중1 부피 공식·서술형",
+   "url": "https://blog.naver.com/gang_a__/224493027503"
+  },
+  {
+   "date": "2026-11-26",
+   "dow": "목",
+   "time": "13:45",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs94",
+   "title": "함현초 수학 | 각도 문제에서 '왜 180도지?'를 묻는 아이가 오래 갑니다",
+   "sub": "초4 각도·왜 180도인가",
+   "url": "https://blog.naver.com/gang-a-/224493017454"
+  },
+  {
+   "date": "2026-11-26",
+   "dow": "목",
+   "time": "13:37",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs93",
+   "title": "배곧해솔중 수학 | 시험은 봤는데 어디서 틀렸는지 모르는 아이",
+   "sub": "중등 시험 후 오답 정리",
+   "url": "https://blog.naver.com/gang-a_/224493006069"
+  },
+  {
+   "date": "2026-11-26",
+   "dow": "목",
+   "time": "13:30",
+   "cat": "blog",
+   "ch": "네이버 블로그 · ildong94(공식)",
+   "title": "배곧라온초 수학 | 분수 곱셈, 아이가 '왜 작아지지?'에서 멈추는 이유",
+   "sub": "초5 분수 곱셈·왜 작아지는가",
+   "url": "https://blog.naver.com/gang_a-/224492994172"
+  },
+  {
+   "date": "2026-11-26",
+   "dow": "목",
+   "time": "",
+   "cat": "place",
+   "ch": "네이버 플레이스 새소식",
+   "title": "12/2(수) 오전 10:30 슈퍼데이 2차 LIVE · 겨울방학 상담",
+   "sub": "대표 공지 · 겨울방학 1:1 학습 진단 안내",
+   "url": "https://m.place.naver.com/place/1693274368/feed"
+  },
+  {
+   "date": "2026-11-25",
+   "dow": "수",
+   "time": "14:05",
+   "cat": "home",
+   "ch": "학원 홈페이지 · gallery4",
+   "title": "대부초 학부모님께 | 넓이 문장제에서 그림만 그리고 멈추는 아이",
+   "sub": "게시판 50번 글",
+   "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=50"
+  },
+  {
+   "date": "2026-11-25",
+   "dow": "수",
+   "time": "13:59",
+   "cat": "blog",
+   "ch": "네이버 블로그 · skid8888",
+   "title": "동방중 수학 | 도형 옮기기는 하는데 규칙을 못 쓰는 아이, 기말 서술형에서 갈립니다",
+   "sub": "중1 도형의 이동·기말 서술형",
+   "url": "https://blog.naver.com/gang_a__/224491434073"
+  },
+  {
+   "date": "2026-11-25",
+   "dow": "수",
+   "time": "13:53",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs94",
+   "title": "배곧한울초 수학 | 답은 맞히는데 왜 맞는지 설명 못 하는 4학년, 지금 잡아야 합니다",
+   "sub": "초4 삼각형 분류·설명하는 수업",
+   "url": "https://blog.naver.com/gang-a-/224491423901"
+  },
+  {
+   "date": "2026-11-25",
+   "dow": "수",
+   "time": "13:46",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs93",
+   "title": "대부중 수학 | 규칙은 찾는데 식을 못 세우는 중1, 원인은 이해력이 아닙니다",
+   "sub": "중1 규칙 찾기→문자와 식",
+   "url": "https://blog.naver.com/gang-a_/224491413794"
+  },
+  {
+   "date": "2026-11-25",
+   "dow": "수",
+   "time": "13:39",
+   "cat": "blog",
+   "ch": "네이버 블로그 · ildong94(공식)",
+   "title": "대부초 수학 | 그림은 그리는데 식을 못 세우는 아이, 원인은 계산이 아닙니다",
+   "sub": "초6 넓이 문장제·대부도 권역",
+   "url": "https://blog.naver.com/gang_a-/224491402232"
+  },
+  {
+   "date": "2026-11-25",
+   "dow": "수",
+   "time": "",
+   "cat": "place",
+   "ch": "네이버 플레이스 새소식",
+   "title": "넓이 문장제에서 그림만 그리고 멈추는 아이, 원인은 계산이 아닙니다",
+   "sub": "요약 + 사진 1장 + 원문 링크",
+   "url": "https://m.place.naver.com/place/1693274368/feed"
+  },
+  {
+   "date": "2026-11-24",
+   "dow": "화",
+   "time": "15:16",
+   "cat": "tt",
+   "ch": "틱톡 · @user188180010",
+   "title": "우리 아이 수학, 지금 이 방향이 맞을까요? #배곧수학학원 #배곧수학",
+   "sub": "3사 동시 전체공개",
+   "url": "https://www.tiktok.com/@user188180010/video/7711618046397353234"
+  },
+  {
+   "date": "2026-11-24",
+   "dow": "화",
+   "time": "15:15",
+   "cat": "yt",
+   "ch": "유튜브 쇼츠 · @jacky7256",
+   "title": "우리 아이 수학, 지금 이 방향이 맞을까요? #배곧수학학원 #배곧수학",
+   "sub": "12/2 설명회 홍보 컷",
+   "url": "https://youtube.com/shorts/I8n9uxNlfUM"
+  },
+  {
+   "date": "2026-11-24",
+   "dow": "화",
+   "time": "13:56",
+   "cat": "home",
+   "ch": "학원 홈페이지 · gallery4",
+   "title": "소수 나눗셈에서 답이 0.74로 나온 아이, 원인은 계산이 아닙니다",
+   "sub": "게시판 49번 글",
+   "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=49"
+  },
+  {
+   "date": "2026-11-24",
+   "dow": "화",
+   "time": "13:47",
+   "cat": "blog",
+   "ch": "네이버 블로그 · skid8888",
+   "title": "사리울중 수학 | 공식 노트를 예쁘게 정리한 아이가 시험장에서 식을 못 세우는 이유",
+   "sub": "중1 입체도형·소래포구 권역",
+   "url": "https://blog.naver.com/gang_a__/224489876545"
+  },
+  {
+   "date": "2026-11-24",
+   "dow": "화",
+   "time": "13:41",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs94",
+   "title": "송운초 수학 | 약수를 다 적는 아이가 최대공약수에서 시간을 다 쓰는 이유",
+   "sub": "초5 약수·배수·정왕동 권역",
+   "url": "https://blog.naver.com/gang-a-/224489869328"
+  },
+  {
+   "date": "2026-11-24",
+   "dow": "화",
+   "time": "13:36",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs93",
+   "title": "배곧중 수학 | 겉넓이 공식을 외운 아이가 서술형에서 절반을 잃는 이유",
+   "sub": "중1 기둥 겉넓이·부피·서술형",
+   "url": "https://blog.naver.com/gang-a_/224489862604"
+  },
+  {
+   "date": "2026-11-24",
+   "dow": "화",
+   "time": "13:31",
+   "cat": "blog",
+   "ch": "네이버 블로그 · ildong94(공식)",
+   "title": "배곧해솔초 수학 | 소수 나눗셈에서 0.74가 나온 아이, 답보다 무서운 것",
+   "sub": "초5 소수 나눗셈·문장제",
+   "url": "https://blog.naver.com/gang_a-/224489855312"
+  },
+  {
+   "date": "2026-11-24",
+   "dow": "화",
+   "time": "",
+   "cat": "clip",
+   "ch": "네이버 클립 · @baegot_math",
+   "title": "우리 아이 수학, 지금 이 방향이 맞을까요? #배곧수학학원 #배곧수학",
+   "sub": "3사 동시 전체공개",
+   "url": "https://naver.me/xG0GD9hh"
+  },
+  {
+   "date": "2026-11-24",
+   "dow": "화",
+   "time": "",
+   "cat": "place",
+   "ch": "네이버 플레이스 새소식",
+   "title": "소수 나눗셈에서 0.74가 나온 아이, 원인은 계산이 아닙니다",
+   "sub": "요약 + 사진 1장 + 원문 링크",
+   "url": "https://m.place.naver.com/place/1693274368/feed"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "17:30",
+   "cat": "insta",
+   "ch": "인스타그램 릴스 · @lecturing_children",
+   "title": "1시간에 8km씩 가까워... #배곧수학",
+   "sub": "원장님 직접 업로드·3사와 같은 영상",
+   "url": "https://www.instagram.com/p/DgE5zctym8X/"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "17:07",
+   "cat": "tt",
+   "ch": "틱톡 · @user188180010",
+   "title": "\"1시간에 8km씩 가까워\" 소수의 나눗셈 문장제, 오답패치 후 다시 풀기 #배곧수학학원 #배곧수학",
+   "sub": "3사 동시 전체공개",
+   "url": "https://www.tiktok.com/@user188180010/video/7711275428391996680"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "17:05",
+   "cat": "yt",
+   "ch": "유튜브 쇼츠 · @jacky7256",
+   "title": "\"1시간에 8km씩 가까워\" 소수의 나눗셈 문장제, 오답패치 후 다시 풀기 #배곧수학학원 #배곧수학",
+   "sub": "학생 소수 나눗셈 문장제 설명",
+   "url": "https://youtube.com/shorts/B0PWgKqK2T4"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "13:59",
+   "cat": "home",
+   "ch": "학원 홈페이지 · gallery4",
+   "title": "배곧초 수학 | 문장제에서 식부터 세우는 아이, 5학년 2학기 대단원 총괄 평가에서 갈립니다",
+   "sub": "게시판 48번 글",
+   "url": "https://bg.gang-a.net/bbs/board.php?bo_table=gallery4&wr_id=48"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "13:48",
+   "cat": "blog",
+   "ch": "네이버 블로그 · skid8888",
+   "title": "소래초 수학 | 오답노트를 예쁘게 쓰는 아이가 다음 시험에서 또 틀리는 이유",
+   "sub": "초4~5 오답패치·소래대교 권역",
+   "url": "https://blog.naver.com/gang_a__/224488323792"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "13:42",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs94",
+   "title": "정왕중 수학 | 문제집을 세 번 푼 아이가 기말고사에서 20점을 잃는 이유",
+   "sub": "중등 기말·정왕동 통학",
+   "url": "https://blog.naver.com/gang-a-/224488315579"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "13:35",
+   "cat": "blog",
+   "ch": "네이버 블로그 · hyhs93",
+   "title": "배곧라라중 수학 | 도형 공식을 외운 아이가 기말 서술형에서 절반을 잃는 이유",
+   "sub": "중2 기말 서술형·도형 근거",
+   "url": "https://blog.naver.com/gang-a_/224488307252"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "13:29",
+   "cat": "blog",
+   "ch": "네이버 블로그 · ildong94(공식)",
+   "title": "배곧초 수학 | 문장제에서 식부터 세우는 아이, 5학년 2학기 대단원 총괄 평가에서 갈립니다",
+   "sub": "초5 문장제·대단원 총괄 평가 대비",
+   "url": "https://blog.naver.com/gang_a-/224488298178"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "",
+   "cat": "clip",
+   "ch": "네이버 클립 · @baegot_math",
+   "title": "\"1시간에 8km씩 가까워\" 소수의 나눗셈 문장제, 오답패치 후 다시 풀기 #배곧수학학원 #배곧수학",
+   "sub": "3사 동시 전체공개",
+   "url": "https://naver.me/5bCQuGY7"
+  },
+  {
+   "date": "2026-11-23",
+   "dow": "월",
+   "time": "",
+   "cat": "place",
+   "ch": "네이버 플레이스 새소식",
+   "title": "문장제에서 식부터 세우는 아이, 원인은 계산이 아닙니다",
+   "sub": "요약 + 사진 1장 + 원문 링크",
+   "url": "https://m.place.naver.com/place/1693274368/feed"
+  }
+ ]
 }
